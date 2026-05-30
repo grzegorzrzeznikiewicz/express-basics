@@ -1,8 +1,10 @@
 const express = require('express');
 const hbs = require('express-handlebars');
+const multer = require('multer');
 const path = require('path');
 
 const app = express();
+const upload = multer({ storage: multer.memoryStorage() });
 
 app.engine('hbs', hbs({
   extname: 'hbs',
@@ -12,6 +14,8 @@ app.engine('hbs', hbs({
 app.set('view engine', 'hbs');
 
 app.use(express.static(path.join(__dirname, '/public')));
+app.use(express.urlencoded({ extended: false }));
+app.use(express.json());
 
 app.use('/user', (req, res) => {
   res.render('login');
@@ -27,6 +31,18 @@ app.get('/about', (req, res) => {
 
 app.get('/contact', (req, res) => {
   res.render('contact');
+});
+
+app.post('/contact/send-message', upload.single('projectDesign'), (req, res) => {
+  const { author, sender, title, message } = req.body;
+  const file = req.file;
+  const allowedExtension = file && /\.(png|jpe?g|gif)$/i.test(file.originalname);
+
+  if (author && sender && title && message && allowedExtension) {
+    res.render('contact', { isSent: true, fileName: file.originalname });
+  } else {
+    res.render('contact', { isError: true });
+  }
 });
 
 app.get('/info', (req, res) => {
