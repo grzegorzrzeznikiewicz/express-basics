@@ -9,8 +9,29 @@ h1 {
   font-style: italic;
 }
 
+nav {
+  margin-bottom: 30px;
+}
+
+nav a {
+  color: #555;
+  margin: 0 10px;
+}
+
+footer {
+  margin-top: 40px;
+}
+
+.dark-layout {
+  background: #282c34;
+  color: #fff;
+}
+
+.dark-layout a {
+  color: #ccc;
+}
+
 img {
   max-width: 520px;
   width: 100%;
 }
-
