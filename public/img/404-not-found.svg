@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">404 not found</title>
+  <desc id="desc">A local 404 not found image.</desc>
+  <rect width="640" height="360" fill="#f5f5f5"/>
+  <rect x="60" y="55" width="520" height="250" rx="14" fill="#ffffff" stroke="#d8d8d8" stroke-width="4"/>
+  <text x="320" y="165" text-anchor="middle" fill="#111111" font-family="Arial, sans-serif" font-size="74" font-weight="700">404</text>
+  <text x="320" y="225" text-anchor="middle" fill="#555555" font-family="Arial, sans-serif" font-size="34">not found</text>
+</svg>
+

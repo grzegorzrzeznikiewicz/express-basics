@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  font-weight: lighter;
+  font-style: italic;
+}
+
+img {
+  max-width: 520px;
+  width: 100%;
+}
+
